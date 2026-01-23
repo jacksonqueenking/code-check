@@ -1,0 +1,226 @@
+{
+  "version": "IBC-2021",
+  "description": "International Building Code 2021 - Selected Requirements",
+  "requirements": [
+    {
+      "check_id": "IBC-2021-1005.1",
+      "requirement_text": "The minimum width of each door opening shall be sufficient for the occupant load thereof and shall provide a minimum clear width of 32 inches. Clear opening width shall be measured between the face of the door and the stop, with the door open 90 degrees.",
+      "section": "1005.1",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["door", "egress", "width", "32 inches", "clear opening"],
+      "visual_indicators": "Look for door schedules, door widths on floor plans, or dimension annotations near doors. Standard interior doors are typically 2'-8\" (32\") or 3'-0\" (36\") wide.",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-1006.2",
+      "requirement_text": "Egress doors shall be readily openable from the egress side without the use of a key or special knowledge or effort.",
+      "section": "1006.2",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["egress", "door", "hardware", "panic", "lever"],
+      "visual_indicators": "Look for door hardware types in schedules or notes. Lever handles or panic bars are compliant; deadbolts or keyed locks on egress side are not.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1010.1",
+      "requirement_text": "Exits shall discharge directly to the exterior of the building or to an exit passageway, an exit court or a public way.",
+      "section": "1010.1",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["exit", "discharge", "exterior", "public way"],
+      "visual_indicators": "Trace exit paths from interior to exterior. Look for doors marked 'EXIT' or egress paths leading to outside.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1011.2",
+      "requirement_text": "Stairways serving occupied floors more than 75 feet above the lowest level of fire department vehicle access shall be smokeproof enclosures.",
+      "section": "1011.2",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["commercial", "assembly", "residential"],
+      "keywords": ["stairway", "smokeproof", "high-rise", "enclosure"],
+      "visual_indicators": "Look for building height, stair enclosure details, and pressurization notes. Applies to buildings over ~7 stories.",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-1011.5.2",
+      "requirement_text": "Stair width shall be not less than 44 inches where the total occupant load of all floors served by the stairway is 50 or more. Stairways serving an occupant load of less than 50 shall have a minimum width of 36 inches.",
+      "section": "1011.5.2",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["stair", "width", "44 inches", "36 inches", "occupant load"],
+      "visual_indicators": "Look for stair dimensions on floor plans or sections. Check occupant load calculations if shown.",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-1011.5.5.2",
+      "requirement_text": "Stair riser heights shall be 7 inches maximum and 4 inches minimum. Stair tread depths shall be 11 inches minimum.",
+      "section": "1011.5.5.2",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["stair", "riser", "tread", "7 inches", "11 inches"],
+      "visual_indicators": "Look for stair sections or details showing riser/tread dimensions. May be in a stair detail drawing.",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-1014.3",
+      "requirement_text": "Handrails shall be provided on both sides of stairways.",
+      "section": "1014.3",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["handrail", "stair", "both sides"],
+      "visual_indicators": "Look for handrail symbols or notes in stair plans and sections. Both sides of stairway should show handrails.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1015.2",
+      "requirement_text": "Guards shall be located along open-sided walking surfaces that are located more than 30 inches measured vertically to the floor or grade below.",
+      "section": "1015.2",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["guard", "guardrail", "open-sided", "30 inches"],
+      "visual_indicators": "Look for guardrails at balconies, mezzanines, or elevated walkways. Height difference over 30\" requires guards.",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-1015.4",
+      "requirement_text": "Required guards shall be not less than 42 inches in height, measured vertically from the walking surface.",
+      "section": "1015.4",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["guard", "height", "42 inches"],
+      "visual_indicators": "Look for guard height dimensions in sections or details. Standard guard height is 42\".",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-1020.1",
+      "requirement_text": "The number of exits or exit access doorways required from any story, basement or occupied roof shall be not less than that specified by Table 1020.1 based on the occupant load.",
+      "section": "1020.1",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["exits", "number", "occupant load", "two exits"],
+      "visual_indicators": "Count exit doors on floor plans. 1-500 occupants needs minimum 2 exits; 501-1000 needs 3; over 1000 needs 4.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1007.1",
+      "requirement_text": "Accessible means of egress shall comply with this section. Accessible spaces shall be provided with not less than one accessible means of egress.",
+      "section": "1007.1",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["accessible", "egress", "ADA", "wheelchair"],
+      "visual_indicators": "Look for accessible routes marked on plans, ramps instead of stairs, and wheelchair symbols.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-903.2.1.1",
+      "requirement_text": "An automatic sprinkler system shall be provided throughout all buildings with a Group A fire area.",
+      "section": "903.2.1.1",
+      "chapter": "Chapter 9 - Fire Protection",
+      "severity": "critical",
+      "applicable_to": ["assembly"],
+      "keywords": ["sprinkler", "fire", "assembly", "Group A"],
+      "visual_indicators": "Look for sprinkler head symbols, fire protection notes, or references to NFPA 13. Assembly occupancies require full sprinkler coverage.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-903.2.8",
+      "requirement_text": "An automatic sprinkler system shall be installed throughout all buildings with a Group R fire area.",
+      "section": "903.2.8",
+      "chapter": "Chapter 9 - Fire Protection",
+      "severity": "critical",
+      "applicable_to": ["residential"],
+      "keywords": ["sprinkler", "fire", "residential", "Group R"],
+      "visual_indicators": "Look for sprinkler head symbols, fire protection notes, or references to NFPA 13R/13D. Residential occupancies typically require sprinklers.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-907.2",
+      "requirement_text": "A fire alarm system shall be installed in accordance with Sections 907.2.1 through 907.2.23 as applicable.",
+      "section": "907.2",
+      "chapter": "Chapter 9 - Fire Protection",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["fire alarm", "smoke detector", "notification"],
+      "visual_indicators": "Look for fire alarm device symbols, smoke detector locations, or fire alarm panel locations on plans.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1009.1",
+      "requirement_text": "Areas of refuge shall be provided for accessibility in accordance with Section 1009.6.",
+      "section": "1009.1",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["area of refuge", "accessible", "wheelchair", "evacuation"],
+      "visual_indicators": "Look for areas of refuge symbols, typically in stair landings or near elevators. Should have two-way communication.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1020.2",
+      "requirement_text": "Where two exits or exit access doorways are required, they shall be placed at a distance apart equal to not less than one-half of the length of the maximum overall diagonal dimension of the area served.",
+      "section": "1020.2",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["exit separation", "diagonal", "remote", "two exits"],
+      "visual_indicators": "Measure the diagonal of the floor area and check that exits are at least half that distance apart.",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-1017.2",
+      "requirement_text": "The minimum width of corridors shall be 44 inches.",
+      "section": "1017.2",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["corridor", "width", "44 inches", "passageway"],
+      "visual_indicators": "Look for corridor dimensions on floor plans. Main corridors should be at least 44\" wide.",
+      "measurement_required": true
+    },
+    {
+      "check_id": "IBC-2021-705.1",
+      "requirement_text": "Fire walls shall have a fire-resistance rating of not less than that required by Table 705.4.",
+      "section": "705.1",
+      "chapter": "Chapter 7 - Fire and Smoke Protection Features",
+      "severity": "critical",
+      "applicable_to": ["all"],
+      "keywords": ["fire wall", "fire rating", "compartment", "separation"],
+      "visual_indicators": "Look for fire wall symbols (usually a thick line with rating notation like '2-HR'), fire rating schedules, or partition type notes.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1009.3",
+      "requirement_text": "Elevator lobbies used as areas of refuge shall comply with Section 1009.6.3 and be provided with direct access to an exit stairway.",
+      "section": "1009.3",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "high",
+      "applicable_to": ["all"],
+      "keywords": ["elevator", "lobby", "area of refuge", "stairway"],
+      "visual_indicators": "Check elevator lobbies for area of refuge designation and proximity to exit stairs.",
+      "measurement_required": false
+    },
+    {
+      "check_id": "IBC-2021-1030.1",
+      "requirement_text": "Emergency escape and rescue openings shall be provided in accordance with Sections 1030.2 through 1030.5.",
+      "section": "1030.1",
+      "chapter": "Chapter 10 - Means of Egress",
+      "severity": "critical",
+      "applicable_to": ["residential"],
+      "keywords": ["egress window", "rescue", "bedroom", "escape"],
+      "visual_indicators": "Look for bedroom windows with dimensions. Egress windows need min 5.7 sq ft opening, 24\" min height, 20\" min width, max 44\" sill height.",
+      "measurement_required": true
+    }
+  ]
+}
